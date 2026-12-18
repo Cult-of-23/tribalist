@@ -1,0 +1,128 @@
+TRIBALIST  0.4.0  /  STREAMS                             ESOTERIC DEVICES
+Windows x64 playtest   /   18 December 2026
+
+FIRST MINUTE
+
+Extract the ZIP and open Tribalist.exe. It starts stopped in Manual.
+Press Space to play. Press L for just the groove. Press L again for the
+leads. Try 1, 2, 3 and 4 to mute individual streams. Press D for Mixer.
+The four strips at the bottom share their levels and mutes with Devices.
+Click a stream name to open its sound controls. M on the keyboard still
+marks a timing problem. The onscreen M on each strip mutes that stream.
+
+For a slow entrance or exit, Shift-click a lead mute while playing. The
+fade takes one master bar from full to silent, or silent to full. Click
+normally to switch quickly. Mute Leads keeps the four individual settings.
+Drums, bass, the S2 synth and the other streams keep their place.
+
+If audio is off, press F10 and choose Audio. Use a Windows stereo output
+at 44.1 or 48 kHz. This unsigned preview uses shared WASAPI and requires
+the Microsoft Visual C++ x64 runtime. No installer is included.
+The Canopy theme remains the default. Change it in F10 > Themes.
+
+FOUR STREAMS
+
+Use A, S, F and G on Devices to trigger the four rows. The A and B buttons
+on the top bar select patterns. Drag a value up and down, hold Shift for
+finer adjustments or use the wheel. The source menu includes Whistle and
+Cicada alongside Throat, Modem, Syllables and your own WAVs.
+
+Pattern A starts with a high whistle at left, a short electronic scrape,
+a long animal call and a cicada at right. Try fading the low call away
+while keeping the insects. B puts a sliced synthetic syllable beside a
+lower call and a second whistle setting. All five presets and every voice
+control remain available. Save a copy before replacing a favourite patch.
+
+Tap the pads to write or remove notes. The number beside M sets the loop
+length from 1 to 16 sixteenths. Shortening a row hides later steps and
+keeps their notes. Pattern A starts at 13, 15, 16 and 11. Use LAND to bring
+the rows and the six classic tracks back together on the next bar.
+In Manual each row plays exactly the steps you entered.
+
+WEAVE
+
+Press Space to start, switch Manual to GEN, then click Weave. The four
+streams now swell and recede separately. Some overlap. Others leave a
+gap or come back in a short burst. Lit steps attract attacks and give
+them weight. Clear all lit steps in a row to let it die away.
+
+  Activity     Raise for denser flights. Zero fades all generated streams.
+  Sync         Raise to favour lit steps and pull attacks onto the grid.
+  Memory       Raise for longer phrases and more stable pitch contours.
+  Seed         Change on the next bar for another repeatable variation.
+
+Weave keeps your sound settings and steps intact. Stop, Reset, leaving
+GEN or changing patterns ends Weave. The existing Live feature still
+works between S1 and S2. Finish Live or a Fill audition before Weave.
+
+MAKE THE KICK
+
+Turn Rain on. If a WAV is assigned to Kick, switch the track back to the
+model first. Hit auditions a kick. Down, Flat and Up set Bend to 32, 64
+and 96. They share the first 90 ms. Tune shifts the whole drum, Punch
+shapes the impact and Drive adds body. Rumble brings in the pitched tail.
+Use Grit to roughen it. At 150 BPM, Decay 115 ends at 392 ms, leaving 8 ms
+before the next quarter. At 127 the tail fills the beat. Changes affect
+the next strike. Level is shared with the mixer.
+
+PATCHES
+
+Select any stream above the sound controls or click its row name.
+
+  Howl       Hold a vowel. Set Scan to 64 to freeze. Sweep Glide or Throat.
+  Chatter    Try a short Length, a small Grain and several adjacent steps.
+  Mate       Leave a beat of silence and answer at a different Tune.
+  Dial-up    Move Machine from a natural tone to a keyed metallic signal.
+  Shred      Reorder very short fragments from a WAV or synthetic syllables.
+
+Length sets the next call from 45 ms to 6 s. Grain sets the window before
+modulation, from 5 to 200 ms. Density sets overlap. Scatter varies position
+and pitch. Reverse turns grains around. Try Flutter for agitation, Throat
+for resonance, then Drive, Echo and Space. Pan each voice separately.
+
+YOUR SPEECH
+
+Select a voice and click Load WAV, or drop a WAV onto its row. Use mono or
+stereo PCM 16, 24 or 32 bit or float 32, 8 to 192 kHz, up to 8 seconds and
+16 MiB. Imports are mixed to mono. Press Shred, then its key. Shred keeps an
+assigned import. The other four patches switch back to internal sources.
+Use the source selector to recall a loaded WAV.
+
+For broken speech, set Shred to 127. Try Position 20, 66 and 110 on the same
+phrase. Let a few consonants through, then leave a gap.
+The slicer jumps across 24 regions. It does not identify words or guarantee
+anonymity. A saved session embeds recoverable mono copies of assigned WAVs.
+Do not share a session containing private takes. A Sample set includes raw
+imports assigned to drum tracks. Voice-only imports are excluded.
+
+SAVE AND EXPORT
+
+Stop, then use Ctrl+Shift+S to save a new .emxstudy. A session stores both
+patterns, all patch settings, lengths and mutes. The performance generated
+by Weave is temporary. Older sessions remain readable. New stream data
+requires v5, so save a new file to keep an older version usable.
+
+Ctrl+E renders programmed steps with their mutes. Stem export includes
+each programmed stream in isolation, including muted ones. A two-second
+tail can cut off a long howl. Keep space at the end of the phrase.
+
+LISTENING GUIDE
+
+Tribalist-Streams.wav is a 32-bar performance at 150 BPM.
+
+  0.0 s    Four generated streams on their own
+  9.6 s    Percussion enters
+ 19.2 s    One-bar fade out on the lead group
+ 20.8 s    One bar of percussion alone
+ 22.4 s    One-bar fade in, with streams still in motion
+ 32.0 s    More activity and looser timing
+ 44.8 s    Percussion leaves
+
+Forest-23 and Forest-91 use the same patches with different seeds.
+Manual.wav plays twelve bars of the written rows. The audio comes from
+the instrument's original synthesis. All examples fade for the last 20 ms.
+
+For glitches, press M. Stop and use the audio menu to save the local timing
+report. Mark does not record audio. Include the pattern, seed and action.
+
+
